@@ -1,0 +1,111 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  background-color: #d6e2f0;
+  font-size: 15px;
+  width: 100%;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 0;
+  margin: 0 auto;
+  width: 90%;
+  height: 100vh;
+}
+
+.container .QR-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  background-color: white;
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.container .QR-box img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.container .QR-box h2 {
+  font-weight: 700;
+  padding: 20px 0;
+  text-align: center;
+  color: #1f3251;
+}
+
+.container .QR-box p {
+  font-weight: 400;
+  text-align: center;
+  color: #68778d;
+  padding-bottom: 20px;
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.attribution a {
+  color: #3e52a3;
+}
+
+@media (min-width: 768px) {
+  .container {
+    margin: 0 auto;
+  }
+  .container .QR-box {
+    width: 50%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    margin: 0 auto;
+    width: 90%;
+    height: 100vh;
+  }
+  .container .QR-box {
+    width: 30%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    margin: 0 auto;
+    width: 90%;
+    height: 100vh;
+  }
+  .container .QR-box {
+    width: 28%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+/*# sourceMappingURL=index.css.map */
