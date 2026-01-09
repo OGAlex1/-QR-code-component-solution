@@ -78,4 +78,4 @@ Users can:
 
 ## 🔗 Acknowledgements
 
-Thanks to Frontend Mentor for providing this project challenge.
+[Thanks to Frontend Mentor for providing this project challenge.](https://www.frontendmentor.io)
